@@ -8,7 +8,7 @@ If the log says a mixin such as `AbstractTextureAccessor` "was not found", the w
 
 **Affects:** closed chests, ender chests and shulker boxes, when BBE's chest or shulker optimization is on.
 
-**Workaround:** in `config/BBEConfig.json`, set `optimize.chest` and `optimize.shulker` to `false`, then restart. The flicker stops.
+**Workaround:** in video setting, under the BBE section set `optimize chest` and `optimize shulker` to `off`. The flicker stops.
 
 Status: known issue, under investigation.
 
